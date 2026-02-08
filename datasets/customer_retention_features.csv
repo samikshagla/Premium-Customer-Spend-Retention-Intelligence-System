@@ -1,0 +1,6 @@
+customer_id,card_tier,spend_drop,rewards_redemptions,service_interactions,avg_resolution_time
+C001,Gold,70.00,1,1,15.0000
+C002,Platinum,250.00,1,1,20.0000
+C003,Centurion,800.00,1,1,45.0000
+C004,Gold,0.00,0,1,35.0000
+C005,Platinum,0.00,1,0,NULL
